@@ -13,6 +13,7 @@ Making notes for myself...
 - Create a vault in your 1Password account with the following items:
 
 | Value | 1Password location | Purpose |
+| --------- | -------- | -------- |
 | sbx login username | "op://SBX/Tasty_sbx/username" | initial login |
 | sbx login password | "op://SBX/Tasty_sbx/credential" | initial login|
 | sbx api username | "op://SBX/tastytrade-sbx-api/username" | api calls |
