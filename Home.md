@@ -10,7 +10,7 @@ Making notes for myself...
 
 - During development and testing I'm going to hardcode the 1Password references in code. That could change to a config file later, but it's not worth the effort right now. 
 
-- Create a vault in your 1Password account named "*SBX*" with the following items:
+- Create a vault in your 1Password account named "**SBX**" with the following items:
 
 | Value | 1Password location | Purpose |
 | --------- | -------- | -------- |
@@ -20,6 +20,7 @@ Making notes for myself...
 | sbx api credential | "op://SBX/tastytrade-sbx-api/credential" | api calls |
 
 - The initial login gets the session token that are used to authenticate the subsequent API calls
+- The code saves the session token in your sbx api credential item so you can leave it blank when you create it. 
 
 ## Setting the enviroment
 
