@@ -1,9 +1,10 @@
 Welcome to the tasty-api wiki!
 
-* Notes
+# Notes
+
 Making notes for myself...
 
-** Setting the enviroment
+## Setting the enviroment
 
 You'll start out with a sandbox account to interact with, and at somepoint you'll work with you live account (`prod`).
 
@@ -11,7 +12,7 @@ You'll start out with a sandbox account to interact with, and at somepoint you'l
 - I do need a place to hold the value for the environment: `sbx` or `prod`. That's because this code runs a new session each time it's called. The environment value will be reset on the `tasty logout` command and it defaults to `sbx` for safety reasons.
 - Switching to the `prod` environment is done on login `tasty login --prod`
 
-** Setting account 
+## Setting account 
 
 - Many of the API commands use the account number as an argument, so Iam making a command that you can use to set the account number once.
 - The account number also needs to be stored outside the program for the same reason as the environment data.
