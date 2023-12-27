@@ -4,6 +4,8 @@ Welcome to the tasty-api wiki!
 
 Making notes for myself...
 
+*GitHub Wiki uses `master` as the default branch and it doesn't look like you can change it. That was a fun waste of time*
+
 ## Setting the enviroment
 
 You'll start out with a sandbox account to interact with, and at somepoint you'll work with you live account (`prod`).
