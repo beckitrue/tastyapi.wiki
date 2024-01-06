@@ -4,7 +4,14 @@ Welcome to the tasty-api wiki!
 
 Making notes for myself...
 
-*GitHub Wiki uses `master` as the default branch and it doesn't look like you can change it. That was a fun waste of time*
+## Refactoring Notes
+
+- I'm going to have a config file to store the information for the working environment
+  - set the environment `sbx` or `money`
+  - set the account number
+- Need to refactor login
+- Need to set environment with its own command rather than use a flag on login
+- `set-env` will need to be run before logging in to `money` environment
 
 ## Setting the 1Password Secret Refs
 
@@ -24,14 +31,14 @@ Making notes for myself...
 
 ## Setting the enviroment
 
-You'll start out with a sandbox account to interact with, and then at somepoint you'll work with your live account (`prod`).
+You'll start out with a sandbox account to interact with, and then at some point you'll work with your live account (`money`).
 
-- I do need a place to hold the value for the environment: `sbx` or `prod`. That's because this code runs a new session each time it's called. The environment value will be reset on the `tasty logout` command and it defaults to `sbx` for safety reasons.
-- Switching to the `prod` environment is done on login `tasty login --prod`
+- Run `set-env [sbx | money]` to set which environment you'll be working with
 
 ## Setting account 
 
-- Many of the API commands use the account number as an argument, so Iam making a command that you can use to set the account number once.
-- The account number also needs to be stored outside the program for the same reason as the environment data.
+Many of the API commands use the account number as an argument, so I am making a command that you can use to set the account number once. The account number will be written to the *config/environment.json* file
+
+- Run `set-account <account number>` to set your account
 
 
